@@ -1,3 +1,11 @@
+# Day 1: 
+- Understanding RSE role and expectations. 
+- logistics
+- meeting team and supervisor
+
+# Day 2: 
+- meeting with project leader
+- understanding project and expectations
 
 Areas and questions to cover:
 
