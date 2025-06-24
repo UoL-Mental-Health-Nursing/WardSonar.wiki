@@ -1,42 +1,46 @@
-# Day 1: 
+## Day 1: 
 - Understanding RSE role and expectations. 
 - logistics
 - meeting team and supervisor
 
-# Day 2: 
+## Day 2: 
 - meeting with project leader
 - understanding project and expectations
 
 # Meeting notes: 
-1. Project Format: 
-- App or Web App: Develop either a mobile app or web app, based on feasibility.
-- Consider factors like platform accessibility, ease of use, and user testing environments.
+#Key Points & Action Items
 
-2. Time Constraints and Practical Considerations
-- Project duration: 6 weeks total.
+**1. Project Format: App or Web App**
+- Decide between developing a mobile app or a web app, depending on feasibility.
+- Consider:
+   - Platform accessibility
+   - Ease of development and deployment
+   - User testing environment
 
-Carefully assess:
+**Action:**
+Weigh the pros and cons of each format and decide early based on what can be realistically delivered within the timeframe.
 
-- Development time vs. complexity
+**2. Time Constraints and Practical Considerations**
+- Timeline: 6 weeks total
+- Key factors to assess:
+   - Development time vs. feature complexity
+   - Ease of deployment: web apps may be faster and easier to share
+   - User accessibility: web apps can be accessed instantly via browser without installation
 
-- Ease of deployment: A web app may be quicker to test and share
+**Action:**
+Choose the format that balances functionality and speed of delivery, keeping the 6-week window in mind.
 
-- User accessibility: Web apps are instantly accessible via browser, no installation required
+**3. Research Previous Work**
+- Review past technical documentation from previous students or research efforts involving similar tools.
+- Use this to guide:
+   - Tech stack choices
+   - Frontend/backend design structure
+   - Data management approaches and best practices
 
-Action: 
-- Weigh the pros and cons of web vs. mobile app development and decide early based on time and deployment ease.
-- Research Previous Work:
-  1. Look into technical documentation and past implementations from previous students or researchers working on similar tools.
+**Action:**
+Go through the shared documents and analyse any relevant technical documentation to inform your planning.
 
-This may help inform your:
-
-- Tech stack decisions
-- Design structure
-- Data handling and UI flow
-
-Action: Request or locate previous project documentation through your supervisor or department.
-
-# Areas and questions to cover:
+**Areas and questions covered in the meeting:**
 
 Subject | Questions to Cover | Responses
 -- | -- | --
