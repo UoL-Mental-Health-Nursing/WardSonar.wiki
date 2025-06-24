@@ -15,3 +15,9 @@ Offline Functionality | Needs extra work for offline access (e.g., Service Worke
 UX Consistency | Depends on good responsive design | Can offer smoother UX with native components
 Setup Complexity | Generally simpler | More complex setup with emulators, SDKs, device testing
 Time Investment | Better suited to shorter timelines | Higher time investment, less ideal for 6-week scope
+
+
+## Which languages to use
+1. Front-end:
+2. Back-end: 
+3. Database: 
