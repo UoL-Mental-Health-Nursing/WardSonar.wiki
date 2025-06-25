@@ -53,7 +53,7 @@ Design & Accessibility | Are there any preferred design standards, branding guid
 Testing & Evaluation | Will the project involve testing or validation? Should I plan to include usability testing, performance checks, or other evaluation metrics? | Not at this point 
 Supervision & Feedback | How often can I check in for feedback or support? Are regular progress meetings or reviews expected throughout the project duration? | Once weekly
 
-# Day 3
+## Day 3
 1. Made a wireframe of the website from johns personal website to resemble the initial wardsonar
 2. Go over the technical doumentation done by the company that worked on making wardsonar initially 
 3. decide on a programming language
