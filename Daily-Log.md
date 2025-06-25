@@ -7,7 +7,7 @@
 - meeting with project leader
 - understanding project and expectations
 
-# Meeting notes: 
+Meeting notes: 
 #Key Points & Action Items
 
 **1. Project Format: App or Web App**
@@ -52,3 +52,9 @@ Data & Privacy | Will real data be used or just mock data? Are there any ethical
 Design & Accessibility | Are there any preferred design standards, branding guidelines, or accessibility requirements (e.g. WCAG) I should follow? | Just a very simple layout
 Testing & Evaluation | Will the project involve testing or validation? Should I plan to include usability testing, performance checks, or other evaluation metrics? | Not at this point 
 Supervision & Feedback | How often can I check in for feedback or support? Are regular progress meetings or reviews expected throughout the project duration? | Once weekly
+
+# Day 3
+1. Made a wireframe of the website from johns personal website to resemble the initial wardsonar
+2. Go over the technical doumentation done by the company that worked on making wardsonar initially 
+3. decide on a programming language
+4. plan a timeline 
