@@ -65,11 +65,11 @@ Supervision & Feedback | How often can I check in for feedback or support? Are r
 
 Layer | Tool | Why
 -- | -- | --
-Frontend | React + Vite or CRA | Fast, matches original stack
-Styling | Material UI or Tailwind CSS | For clean UI
-Backend | Flask or Express | Lightweight alternative to Laravel
-Database | SQLite (dev) / PostgreSQL (prod) | Easier than MySQL for quick setup
-API Hosting | Render or Fly.io | Easy to deploy small APIs
+Frontend | React + Vite| Fast, matches original stack
+Styling | Material UI| For clean UI
+Backend | Flask | Lightweight alternative to Laravel
+Database | PostgreSQL (prod) | Easier than MySQL for quick setup
+API Hosting | Render | Easy to deploy small APIs
 Frontend Hosting | Netlify | Auto-deploy from GitHub, HTTPS, fast
 
 
