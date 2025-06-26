@@ -18,6 +18,7 @@ Time Investment | Better suited to shorter timelines | Higher time investment, l
 
 
 ## Which languages to use
-1. Front-end:
+1. Front-end: HTML, CSS
 2. Back-end: 
 3. Database: 
+4. Deployment: Netlify 
