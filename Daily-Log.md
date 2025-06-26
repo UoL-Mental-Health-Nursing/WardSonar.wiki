@@ -63,7 +63,15 @@ Supervision & Feedback | How often can I check in for feedback or support? Are r
 ## Day 4
 1. Finalised the programming languages and tech stack for the project:
 
-[Insert stack details once decided – e.g. React, Flask, MySQL]
+Layer | Tool | Why
+-- | -- | --
+Frontend | React + Vite or CRA | Fast, matches original stack
+Styling | Material UI or Tailwind CSS | For clean UI
+Backend | Flask or Express | Lightweight alternative to Laravel
+Database | SQLite (dev) / PostgreSQL (prod) | Easier than MySQL for quick setup
+API Hosting | Render or Fly.io | Easy to deploy small APIs
+Frontend Hosting | Netlify | Auto-deploy from GitHub, HTTPS, fast
+
 
 2. Planned a project timeline outlining key phases:
 
@@ -71,4 +79,4 @@ Supervision & Feedback | How often can I check in for feedback or support? Are r
 
    - Testing period
 
-   - Deployment and final review
+   - Deployment and final review<html>
