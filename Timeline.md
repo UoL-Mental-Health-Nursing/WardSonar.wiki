@@ -7,10 +7,10 @@
 |            | - Review previous documentation                                                                             | ✔ GitHub repo set up                                                            |
 |            | - Create initial wireframes                                                                                 |                                                                                  |
 | **Week 2** | **Frontend Development – Patient Interface**                                                                | ✔ Patient interface (3 screens) functional                                      |
-|            | - Set up React project (Vite or CRA)                                                                        | ✔ Offline mode (localStorage) working                                           |
+|            | - Set up React project (CRA)                                                                        | ✔ Offline mode (localStorage) working                                           |
 |            | - Build weather-based reporting form                                                                        |                                                                                  |
 |            | - Implement offline storage                                                                                 |                                                                                  |
-| **Week 3** | **Backend API Setup + Integration**                                                                         | ✔ REST API (Flask or Express) deployed                                          |
+| **Week 3** | **Backend API Setup + Integration**                                                                         | ✔ REST API (Flask) deployed                                          |
 |            | - Build API endpoints (submit report, fetch reports)                                                        | ✔ Database (SQLite/PostgreSQL) connected                                        |
 |            | - Set up SQLite/PostgreSQL                                                                                  | ✔ Data flow between frontend and backend functional                             |
 |            | - Connect frontend form to backend                                                                          |                                                                                  |
