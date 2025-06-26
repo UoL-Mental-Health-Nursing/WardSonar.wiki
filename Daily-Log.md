@@ -54,7 +54,21 @@ Testing & Evaluation | Will the project involve testing or validation? Should I 
 Supervision & Feedback | How often can I check in for feedback or support? Are regular progress meetings or reviews expected throughout the project duration? | Once weekly
 
 ## Day 3
-1. Made a wireframe of the website from johns personal website to resemble the initial wardsonar
-2. Go over the technical doumentation done by the company that worked on making wardsonar initially 
-3. decide on a programming language
-4. plan a timeline 
+1.Created a wireframe for the web application based on elements from John’s personal website to loosely resemble the original WardSonar interface.
+
+2. Reviewed the technical documentation provided by the company that originally developed WardSonar to better understand the architecture, tools used, and data flow.
+
+
+
+## Day 4
+1. Finalised the programming languages and tech stack for the project:
+
+[Insert stack details once decided – e.g. React, Flask, MySQL]
+
+2. Planned a project timeline outlining key phases:
+
+   - Development milestones
+
+   - Testing period
+
+   - Deployment and final review
