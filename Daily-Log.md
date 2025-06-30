@@ -80,3 +80,5 @@ Frontend Hosting | Netlify | Auto-deploy from GitHub, HTTPS, fast
    - Testing period
 
    - Deployment and final review<html>
+
+## Day 5
