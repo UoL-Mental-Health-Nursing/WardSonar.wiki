@@ -79,6 +79,18 @@ Frontend Hosting | Netlify | Auto-deploy from GitHub, HTTPS, fast
 
    - Testing period
 
-   - Deployment and final review<html>
+   - Deployment and final review
 
-## Day 5
+## Day 5 
+
+- **Deployed frontend** successfully using Netlify.
+- **Created core pages**:
+  - Home page (`/`)
+  - Patient pages structure (`/patient`, `/patient/step2`, `/patient/step3`)
+- **Patient Step 1** page development:
+  - Implemented mood selection interface with clickable SVG options.
+  - State and navigation logic wired.
+- **Plan for Day 6–7**:
+  - Day 6: Implement logic and UI for **Patient Step 2 & 3**.
+  - Day 7: Complete **styling/CSS** for patient interface and polish accessibility.
+
