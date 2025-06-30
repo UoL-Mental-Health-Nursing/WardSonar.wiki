@@ -18,7 +18,7 @@ Time Investment | Better suited to shorter timelines | Higher time investment, l
 
 
 ## Which languages to use
-1. Front-end: HTML, CSS
-2. Back-end: 
-3. Database: 
+1. Front-end: React, Vite and Material UI for styling
+2. Back-end: Flask
+3. Database: PostgreSQL
 4. Deployment: Netlify 
