@@ -90,7 +90,13 @@ Frontend Hosting | Netlify | Auto-deploy from GitHub, HTTPS, fast
 - **Patient Step 1** page development:
   - Implemented mood selection interface with clickable SVG options.
   - State and navigation logic wired.
+**Patient Step 2** page development:
+  - Implemented direction selection interface with clickable SVG options.
+  - State and navigation logic wired.
+**Patient Step 3** page development:
+  - Implemented component impacting the mood selection interface with clickable SVG options.
+  - State and navigation logic wired.
 - **Plan for Day 6–7**:
-  - Day 6: Implement logic and UI for **Patient Step 2 & 3**.
+  - Day 6: improve logic and UI for **Patient Step**.
   - Day 7: Complete **styling/CSS** for patient interface and polish accessibility.
 
