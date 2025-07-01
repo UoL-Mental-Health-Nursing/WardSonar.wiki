@@ -100,3 +100,16 @@ Frontend Hosting | Netlify | Auto-deploy from GitHub, HTTPS, fast
   - Day 6: improve logic and UI for **Patient Step**.
   - Day 7: Complete **styling/CSS** for patient interface and polish accessibility.
 
+## Day 6
+- **Added all staff pages**:  
+  - Staff dashboard (`/staff/dashboard`)  
+  - Stats pages for each user input category (`/staff/details/mood`, `/staff/details/direction`, `/staff/details/factors`)  
+- **Implemented staff login system** with protected route access.  
+- **Integrated visual elements**:  
+  - Bar charts for mood and direction data  
+  - Pie charts for contributing factors  
+  - Data fetched and updated via local storage.  
+- **Plan for Day 7**:  
+  - Focus on CSS styling and UI polish.  
+  - Conduct thorough testing.
+
