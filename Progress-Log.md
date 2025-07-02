@@ -113,3 +113,15 @@ Frontend Hosting | Netlify | Auto-deploy from GitHub, HTTPS, fast
   - Focus on CSS styling and UI polish.  
   - Conduct thorough testing.
 
+## Day 7
+- **Fixed CSS**
+  - removed inconsistencies
+  - made it more stable overall
+- **Added accessibility settings**
+  - Font Size
+  - Contrast
+- **Completed Javascript files Testing using ESLint**  
+- **Improved filter logic**
+  - For staff dashboard the filter logic was improved to work better
+-**Completed CSS testing using W3validator**
+
