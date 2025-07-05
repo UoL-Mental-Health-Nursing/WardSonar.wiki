@@ -1,4 +1,4 @@
-# Week-1 Meeting Notes  
+# Week-1
 **Date:** 24.06.25  
 
 ---
@@ -59,7 +59,7 @@ Set a fixed weekly meeting slot and prepare a brief progress update or demo for 
 
 
 
-# Week-2 Meeting Notes  
+# Week-2 
 **Date:** 01.07.25  
 
 ---
