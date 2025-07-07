@@ -66,7 +66,7 @@ Supervision & Feedback | How often can I check in for feedback or support? Are r
 Layer | Tool | Why
 -- | -- | --
 Frontend | React + Vite| Fast, matches original stack
-Styling | Material UI| For clean UI
+Styling | CSS | For ease
 Backend | Flask | Lightweight alternative to Laravel
 Database | PostgreSQL (prod) | Easier than MySQL for quick setup
 API Hosting | Render | Easy to deploy small APIs
@@ -125,3 +125,8 @@ Frontend Hosting | Netlify | Auto-deploy from GitHub, HTTPS, fast
   - For staff dashboard the filter logic was improved to work better
 -**Completed CSS testing using W3validator**
 
+## Day 8
+- **Updated color contrast for graphs**
+- **Changed the direction meter for ease of understanding**
+- ** fixed backend connection issues**
+- **Added basic manager side login and dashboard**
