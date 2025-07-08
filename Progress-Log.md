@@ -130,3 +130,48 @@ Frontend Hosting | Netlify | Auto-deploy from GitHub, HTTPS, fast
 - **Changed the direction meter for ease of understanding**
 - ** fixed backend connection issues**
 - **Added basic manager side login and dashboard**
+
+## Day 9
+
+### Staff System
+- Introduced ward-based login system  
+  - Staff can now only access data specific to their ward
+- Completed dashboard update  
+  - Dashboard now filters data using the ward stored in `localStorage`
+
+### Manager System
+- Started building the manager side
+  - Created `Manager` model using `Flask-SQLAlchemy`
+  - Manager accounts can only be created by the admin (no self-registration)
+- To do: connect with NeonDB to store and manage manager credentials
+
+### Manager Dashboard
+- Planned: Add ward-based filtering so managers can view data from specific wards
+
+---
+
+## Upcoming Tasks
+
+### Database
+- [ ] Set up NeonDB and integrate with Flask
+- [ ] Migrate models (`Manager`, `Responses`, etc.) to NeonDB
+- [ ] Seed the database with at least one initial manager account
+
+### Manager Authentication
+- [ ] Implement backend route for secure manager login
+- [ ] Create manager login UI in React
+- [ ] Optional: Add session/token-based authentication
+
+### Bugs to Investigate
+- Data refresh issue after logout
+  - After logout and login, data sometimes appears missing
+  - Possible causes:
+    - `localStorage` is being cleared on logout
+    - Component does not re-fetch data after login
+    - Backend not returning correct filtered data for the ward
+  - Actions:
+    - Ensure `ward` is being properly set after login
+    - Confirm fetch logic is triggered on mount or login
+    - Test backend endpoint with a known ward manually
+
+---
