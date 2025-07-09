@@ -175,3 +175,33 @@ Frontend Hosting | Netlify | Auto-deploy from GitHub, HTTPS, fast
     - Test backend endpoint with a known ward manually
 
 ---
+## Day 10  
+
+Completed Tasks
+
+- **Fixed Manager Login Flow**
+  - Ensured secure username and password authentication for managers.
+  - Improved error handling and feedback for invalid logins.
+
+- 📊 **Manager Dashboard Functionality**
+  - Fully implemented dynamic ward selection to view feedback data.
+  - Resolved issue with data not persisting or displaying post-login.
+  - Adjusted direction meter logic for better visual accuracy.
+
+- **Backend Deployment**
+  - Successfully deployed the Flask backend using **Render**.
+  - Handled dependency issues by modifying `requirements.txt` and Python version compatibility.
+  - Verified all API routes function correctly on the deployed endpoint.
+
+- **Hamburger Menu Fixes**
+  - Centered the hamburger icon properly within its wrapper on the top-right.
+  - Increased icon size for better accessibility and visual balance.
+  - Tidied up alignment and layout to match overall UI design.
+
+### Next Steps
+
+- Finalize multi-ward view logic for manager dashboard (if needed).
+- Add custom help text/instructions for patients and staff.
+- Continue refining responsiveness and accessibility across pages.
+
+---
