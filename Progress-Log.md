@@ -205,3 +205,12 @@ Completed Tasks
 - Continue refining responsiveness and accessibility across pages.
 
 ---
+# Day 11
+# Day 12
+# Day 13
+- fixed connection issues with deployed backend and frontend
+# Day 14
+- Set up NeonDB and integrated with Flask
+- Migrate models (Manager, Responses, etc.) to NeonDB
+- Seed the database with at least one initial manager account
+- fixing connection issues 
