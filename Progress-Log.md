@@ -213,4 +213,9 @@ Completed Tasks
 - Set up NeonDB and integrated with Flask
 - Migrate models (Manager, Responses, etc.) to NeonDB
 - Seed the database with at least one initial manager account
-- fixing connection issues 
+- fixing connection issues
+
+#Day 15
+#Day 16
+- attempted fixing the database issue
+- need to recreate the tables and seed them with values
