@@ -67,3 +67,21 @@ The backend processes all data and mediates between the frontend and database.
 **Advantages:**
 - Independent updates to each layer.
 - Flexible and efficient deployment pipeline.
+
+## 6. Common Deployment and Integration Issues
+This section outlines some key issues encountered during development and deployment, and how they were resolved.
+
+- **CORS Misconfiguration**
+A common issue when deploying a separate frontend and backend is a Cross-Origin Resource Sharing (CORS) error. This occurs when a web browser blocks requests from the frontend domain (Netlify) to the backend domain (Render).
+
+**Solution:** We had to explicitly configure Flask-CORS in app.py to accept requests from our specific Netlify frontend URL. We also had to add an @app.after_request decorator to ensure all necessary CORS headers were included in every response, which fixed a recurring preflight request issue.
+
+- **Backend Data Handling**
+Initially, the API endpoints for fetching responses were not correctly retrieving the causes (contributing factors) for each submission. This meant the dashboard charts were empty.
+
+**Solution:** We updated the get_all_responses and get_ward_responses functions in app.py. We added a list comprehension to retrieve the text for all Cause objects linked to a Submission and included this list in the JSON response, ensuring the frontend had all the necessary data.
+
+- **Frontend Data Matching**
+After fixing the backend, the frontend charts were still not displaying correctly. This was due to inconsistencies in how data was being requested and displayed.
+
+**Solution:** The React components (WardDashboard.js, Step3Stats.js, etc.) were updated to correctly process the new causes array from the API. We also corrected a subtle bug where the backend Cause text for "the staff" was being checked against a different string ("staff") in the frontend, leading to an inaccurate count.
